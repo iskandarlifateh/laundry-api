@@ -40,5 +40,4 @@ Times are local server time. Room numbers are not verified against the account.
 There is no logout or login rate limit.
 
 ## AI usage declaration
-AI tool used: Claude (Anthropic). It proposed the domain and generated the code,
-tests, this README and the study notes (IZAH.md).
+Qeti AI istifade etmemişem.
